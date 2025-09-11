@@ -1,5 +1,5 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import Home from '../page/Home/App';
+import Home from '../page/Home/home';
 import About from '../page/About/about';
 import Layout from '../page/Layout/layout'
 const router = createBrowserRouter([
@@ -11,7 +11,7 @@ const router = createBrowserRouter([
             { path: 'about', element: <About /> },
         ]
     },
-    // { path: '*', element: <NotFound /> }
+    { path: '*', element: <Home /> }
 ]);
 
 export default function AppRouter() {
